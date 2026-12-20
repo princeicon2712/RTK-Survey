@@ -24,29 +24,29 @@ base mode on-- $PQTMCFGRCVRMODE,W,2*29 [ responce - 2 ok
 save -- $PQTMSAVEPAR*5A
 
 Firmware পরীক্ষা -- $PQTMVERNO*58
-☐
+
 Default Restore all-- $PQTMRESTOREPAR*13
-☐
+
 Survey-in-- $PQTMCFGSVIN,W,1,360,1.0,0,0,0*0D
-☐
+
 Base Coordinate chack -- $PQTMCFGSVIN,R*26
-☐
+
 Fixed Coordinate 
-☐
+
 MSM7 -- $PAIR432,1*22
-☐
+
 RTCM 1005 -- $PAIR434,1*24
-☐
+
 Ephemeris -- $PAIR436,1*26 
-☐
+
 Configuration Save
-☐
+
 RTCM Output পরীক্ষা
-☐
+
 Rover Connection
-☐
+
 RTK FIX পরীক্ষা
-☐
+
 
 
 <!--[profile](./RTK.jpeg)-->

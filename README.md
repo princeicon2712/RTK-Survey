@@ -14,17 +14,39 @@ i# RTK-Survey
 
 ## Surpad 4.2 apk [ মোবাইল দিয়েও প্রেকটিস করা যা]
 
-## 100% $ignal 
 
-GPS (1004, 1077)
+## Base Station-এর চূড়ান্ত চেকলিস্ট কাজ অবস্থা
 
-GLONASS (1012, 1087)
+rover mode on -- $PQTMCFGRCVRMODE,W,1*2A
 
-Galileo (1097)
+base mode on-- $PQTMCFGRCVRMODE,W,2*29 [ responce - 2 ok
 
-BeiDou (1127)
+save -- $PQTMSAVEPAR*5A
 
-SBAS (1107)
+Firmware পরীক্ষা -- $PQTMVERNO*58
+☐
+Default Restore all-- $PQTMRESTOREPAR*13
+☐
+Survey-in-- $PQTMCFGSVIN,W,1,360,1.0,0,0,0*0D
+☐
+Base Coordinate chack -- $PQTMCFGSVIN,R*26
+☐
+Fixed Coordinate 
+☐
+MSM7 -- $PAIR432,1*22
+☐
+RTCM 1005 -- $PAIR434,1*24
+☐
+Ephemeris -- $PAIR436,1*26 
+☐
+Configuration Save
+☐
+RTCM Output পরীক্ষা
+☐
+Rover Connection
+☐
+RTK FIX পরীক্ষা
+☐
 
 
 <!--[profile](./RTK.jpeg)-->

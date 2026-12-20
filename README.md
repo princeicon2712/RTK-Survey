@@ -17,6 +17,8 @@ i# RTK-Survey
 
 ## Base Station-এর চূড়ান্ত চেকলিস্ট কাজ অবস্থা
 
+mode chack-- $PQTMCFGRCVRMODE,R*32 [ module কোন অবস্থ্য় আছে চ্যাক করা ]
+
 rover mode on -- $PQTMCFGRCVRMODE,W,1*2A
 
 base mode on-- $PQTMCFGRCVRMODE,W,2*29 [ responce - 2 ok
